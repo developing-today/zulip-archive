@@ -16,7 +16,7 @@
         },
         "general": {
             "id": 452156,
-            "latest_id": 640990926,
+            "latest_id": 657653628,
             "topic_data": {
                 "(no topic)": {
                     "latest_date": 1732342309,
@@ -55,8 +55,8 @@
                     "size": 3
                 },
                 "signups": {
-                    "latest_date": 1792048026,
-                    "size": 2
+                    "latest_date": 1798781110,
+                    "size": 3
                 },
                 "todo": {
                     "latest_date": 1752119256,
@@ -79,5 +79,5 @@
             }
         }
     },
-    "time": 1798766816.910128
+    "time": 1798792916.3306694
 }

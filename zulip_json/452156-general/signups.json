@@ -10,5 +10,11 @@
         "id": 631861597,
         "sender_full_name": "Notification Bot",
         "timestamp": 1792048026
+    },
+    {
+        "content": "<p><span class=\"user-mention silent\" data-user-id=\"1261928\">Z Q</span> joined this organization.</p>",
+        "id": 657653628,
+        "sender_full_name": "Notification Bot",
+        "timestamp": 1798781110
     }
 ]
